@@ -1,24 +1,42 @@
 {
   "authorId": "jFVg8REAAAAJ",
   "authorName": "Sakib Mahmud",
-  "checkedOn": "2026-11-16",
+  "checkedOn": "2026-12-02",
   "totals": {
-    "citations": 2314,
+    "citations": 2348,
     "hIndex": 27,
     "i10Index": 46
   },
   "recent": {
     "since": 2021,
-    "citations": 2304,
+    "citations": 2338,
     "hIndex": 26,
     "i10Index": 46
   },
   "yearly": [
-    { "year": 2021, "citations": 35 },
-    { "year": 2022, "citations": 148 },
-    { "year": 2023, "citations": 314 },
-    { "year": 2024, "citations": 574 },
-    { "year": 2025, "citations": 641 },
-    { "year": 2026, "citations": 575 }
+    {
+      "year": 2021,
+      "citations": 35
+    },
+    {
+      "year": 2022,
+      "citations": 148
+    },
+    {
+      "year": 2023,
+      "citations": 315
+    },
+    {
+      "year": 2024,
+      "citations": 575
+    },
+    {
+      "year": 2025,
+      "citations": 642
+    },
+    {
+      "year": 2026,
+      "citations": 604
+    }
   ]
 }
